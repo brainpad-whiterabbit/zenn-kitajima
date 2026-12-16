@@ -1,0 +1,15 @@
+id: p6
+tickets: [t20, t21]
+after:
+  t21:
+    - t20
+pending_approval: true
+details:
+  t20:
+    scope: 記事の本文（1〜8の節）、旧記事と旧画像フォルダの削除、flow.png と GIF 2本の移動。イメージ図は含まない
+    approach: mise run new で雛形を作り、原典と事例記事を読み直しながら書き、yomiyasu で推敲して lint を通す
+    tier: standard
+  t21:
+    scope: 2の節のイメージ図1枚と、本文の「<図>」の行の置き換え
+    approach: 人はコーチ役、AI はメンバーという役割に絞った図を flow.png の配色に合わせて作る
+    tier: standard
