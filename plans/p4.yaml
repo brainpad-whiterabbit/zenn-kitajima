@@ -1,5 +1,4 @@
 id: p4
-project: default
 tickets: [t9, t10, t13, t11, t14, t15]
 after:
   t10:
@@ -40,3 +39,4 @@ details:
     tier: light
 approved_by: Eiki Kitajima/agent
 approved_at: 2026-11-12T13:07:29Z
+closed_at: 2026-11-17T09:16:07Z
