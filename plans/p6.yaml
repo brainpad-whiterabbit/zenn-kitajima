@@ -3,7 +3,7 @@ tickets: [t20, t21]
 after:
   t21:
     - t20
-pending_approval: true
+pending_approval: false
 details:
   t20:
     scope: 記事の本文（1〜8の節）、旧記事と旧画像フォルダの削除、flow.png と GIF 2本の移動。イメージ図は含まない
@@ -13,3 +13,5 @@ details:
     scope: 2の節のイメージ図1枚と、本文の「<図>」の行の置き換え
     approach: 人はコーチ役、AI はメンバーという役割に絞った図を flow.png の配色に合わせて作る
     tier: standard
+approved_by: Eiki Kitajima
+approved_at: 2026-12-16T07:09:41Z
